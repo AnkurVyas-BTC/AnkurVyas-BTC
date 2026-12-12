@@ -4,8 +4,8 @@
 Ruby on Rails & React JS Web Developer at EzriRx
 
 ```ruby
-def what_is_your_favourite_programming_quote
-  "By coding 💻, I am making someone's life easier or better 😌 !!!"
+def why_i_code
+  "To make someone's life a little easier."
 end
 ```
 
