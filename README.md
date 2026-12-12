@@ -1,6 +1,5 @@
 ![Ankur Vyas Banner](https://github.com/AnkurVyas-BTC/AnkurVyas-BTC/assets/7837010/e72bb20f-5980-431c-b072-4ae63fdec93b)
 
-
 Senior Software Engineer at EzriRx · Work GitHub: [@AnkurVyasAce](https://github.com/AnkurVyasAce)
 
 ```ruby
