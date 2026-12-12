@@ -1,7 +1,7 @@
 ![Ankur Vyas Banner](https://github.com/AnkurVyas-BTC/AnkurVyas-BTC/assets/7837010/e72bb20f-5980-431c-b072-4ae63fdec93b)
 
 
-Ruby on Rails & React JS Web Developer at EzriRx
+Senior Software Engineer at EzriRx
 
 ```ruby
 def why_i_code
