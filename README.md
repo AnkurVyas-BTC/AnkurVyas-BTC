@@ -9,13 +9,23 @@ def why_i_code
 end
 ```
 
-🚀 Experienced in robust web app architecture with Ruby on Rails for backend development, including RESTful API design and DB optimization.
+👨‍💻 Senior Software Engineer specializing in full-stack development, software architecture and building scalable, maintainable applications.
 
-⚛️ Proficient in crafting interactive UIs with React and modern JS libraries, with a grasp of component-based architecture and state management.
+🚀 Experienced in backend development with Ruby on Rails, RESTful API design, third-party integrations, background processing and event-driven architecture.
 
-🗃️ Expertise in DB design, optimization, and management for seamless integration with apps.
+⚛️ Proficient in building modern, responsive user interfaces using React, Next.js, JavaScript and TypeScript.
 
-🌐 Passionate about staying current with web dev trends and eager to collaborate on innovative projects.
+🗃️ Skilled in database design, query optimization, caching and search technologies, including PostgreSQL, MySQL, Redis and Elasticsearch.
+
+🤖 Actively embracing AI-assisted software engineering with Claude Code, OpenAI Codex and Gemini, exploring AI agents, reusable skills, context engineering and intelligent automation.
+
+☁️ Experienced in cloud infrastructure, containerization and CI/CD automation using AWS, Docker and GitHub Actions.
+
+🧠 Passionate about system design, clean code, developer productivity and technical mentoring.
+
+🌐 Always curious about emerging technologies and open to collaborating on innovative projects.
+
+Always learning. Always building. Always curious. 🚀
 
 #### 🤖 AI & Developer Tools
 
