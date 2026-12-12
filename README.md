@@ -17,6 +17,14 @@ end
 
 🌐 Passionate about staying current with web dev trends and eager to collaborate on innovative projects.
 
+#### 🤖 AI & Developer Tools
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-2563EB.svg?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik02IDIxYTYgNiAwIDAgMS0yLTExIDggOCAwIDAgMSAxNiAwIDYgNiAwIDAgMS0yIDExWiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNFQiIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJtNyA5IDQgNC00IDRtNS0xaDUiLz48L3N2Zz4%3D)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4.svg?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-191919.svg?style=for-the-badge&logo=cursor&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-6D4AFF.svg?style=for-the-badge&logo=google&logoColor=white)
+
 #### Top skills
 ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)
 ![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
